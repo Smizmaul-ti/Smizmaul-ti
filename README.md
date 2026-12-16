@@ -51,17 +51,11 @@ Busco integrar minha experiência em infraestrutura e operações de TI às prá
 ### 🚀 Projetos em Destaque
 
 - 📚 **[Tech Library](https://github.com/Smizmaul-ti/TechLibrary)** — Biblioteca digital interativa de referências técnicas, organizada em oito áreas do conhecimento, com pesquisa, filtros e acervo em português e inglês.
-
 - 🤖 **AI Agent Office** — Cockpit operacional 3D para visualização e supervisão de agentes de IA, com acompanhamento de atividades, estados operacionais, integrações e aprovação humana. JavaScript, Three.js e Cloudflare.
-- 
 - 🎙️ **ShortDub Studio** — Plataforma de processamento audiovisual, cortes automatizados, tradução contextual e dublagem sincronizada com IA. Python, Whisper, Gemini, Demucs, TTS e FFmpeg.
-- 
 - 🧠 **Intelligence Architecture V3** — Arquitetura modular de inteligência operacional aplicada à Engenharia de Software, com engenharia de contexto, recuperação seletiva de conhecimento, governança multiagente e validação baseada em evidências.
-- 
 - 🛡️ **CloudOps AI Hub** — Plataforma de gerenciamento de incidentes, operações de TI e automação, com Next.js, ASP.NET Core, PostgreSQL, Docker e arquitetura cloud em desenvolvimento.
-- 
 - 🎯 **Leads — Opportunity Intelligence** — Ferramenta de inteligência comercial B2B para descoberta, enriquecimento e qualificação de empresas. React, TypeScript, Python e Cloudflare Workers/D1.
-- 
 - 🌐 **[Smizmaul TI](https://www.smizmaulti.com.br/)** — Website — Experiência digital interativa com arquitetura modular, direção de arte, motion design, WebGL e Three.js.
 
 ---
