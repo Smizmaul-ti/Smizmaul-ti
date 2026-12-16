@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- Camada 1: Hero SVG Animado com Maquina de Escrever Dinamica (Dark & Light) -->
@@ -7,14 +8,12 @@
   <img alt="Lucas Smizmaul Cockpit" src="./hero_banner.svg" width="100%" />
 </picture>
 
-<br/><br/>
-
+<br/>
 
 <!-- Contato e Portfólio -->
-<a href="https://www.linkedin.com/in/lucassmizmaul/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="mailto:smizmaul.solucoes@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" height="28" alt="Gmail" /></a>&nbsp;&nbsp;
-<a href="https://www.smizmaulti.com.br/"><img src="https://img.shields.io/badge/Portfólio-17191E?style=flat&logo=firefox&logoColor=D6F34A" height="28" alt="Portfólio" /></a>
-
+<a href="https://www.linkedin.com/in/lucassmizmaul/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" width="110" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="mailto:smizmaul.solucoes@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" width="110" alt="Gmail" /></a>&nbsp;&nbsp;
+<a href="https://www.smizmaulti.com.br/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-17191E?style=flat&logo=firefox&logoColor=D6F34A" width="130" alt="Portfólio" /></a>
 
 </div>
 
@@ -47,15 +46,15 @@ Busco integrar minha experiência em infraestrutura e operações de TI às prá
 - 📚 **[Tech Library](https://github.com/Smizmaul-ti/TechLibrary)** — Biblioteca digital interativa de referências técnicas, organizada em oito áreas do conhecimento, com pesquisa, filtros e acervo em português e inglês.
 
 - 🤖 **AI Agent Office** — Cockpit operacional 3D para visualização e supervisão de agentes de IA, com acompanhamento de atividades, estados operacionais, integrações e aprovação humana. JavaScript, Three.js e Cloudflare.
-  
+
 - 🎙️ **ShortDub Studio** — Plataforma de processamento audiovisual, cortes automatizados, tradução contextual e dublagem sincronizada com IA. Python, Whisper, Gemini, Demucs, TTS e FFmpeg.
-  
+
 - 🧠 **Intelligence Architecture V3** — Arquitetura modular de inteligência operacional aplicada à Engenharia de Software, com engenharia de contexto, recuperação seletiva de conhecimento, governança multiagente e validação baseada em evidências.
-  
+
 - 🛡️ **CloudOps AI Hub** — Plataforma de gerenciamento de incidentes, operações de TI e automação, com Next.js, ASP.NET Core, PostgreSQL, Docker e arquitetura cloud em desenvolvimento.
-  
+
 - 🎯 **Leads — Opportunity Intelligence** — Ferramenta de inteligência comercial B2B para descoberta, enriquecimento e qualificação de empresas. React, TypeScript, Python e Cloudflare Workers/D1.
-  
+
 - 🌐 **[Smizmaul TI](https://www.smizmaulti.com.br/)** — Website — Experiência digital interativa com arquitetura modular, direção de arte, motion design, WebGL e Three.js.
 
 ---
