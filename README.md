@@ -8,7 +8,10 @@
   <img alt="Lucas Smizmaul Cockpit" src="./hero_banner.svg" width="100%" />
 </picture>
 
-<br/><br/>
+</div>
+
+<div align="center">
+<br/>
 
 <!-- Contato e Portfólio -->
 <a href="https://www.linkedin.com/in/lucassmizmaul/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" width="110" alt="LinkedIn" /></a>&nbsp;&nbsp;
