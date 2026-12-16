@@ -50,7 +50,7 @@ Busco integrar minha experiência em infraestrutura e operações de TI às prá
 
 ### 🚀 Projetos em Destaque
 
-- 📚 **[Tech Library]**(https://github.com/Smizmaul-ti/TechLibrary) — Biblioteca digital interativa de referências técnicas, organizada em oito áreas do conhecimento, com pesquisa, filtros e interface bilíngue.
+- 📚 **Tech Library** — Biblioteca digital interativa de referências técnicas, organizada em oito áreas do conhecimento, com pesquisa, filtros e interface bilíngue.
 
 - 🤖 **AI Agent Office** — Cockpit operacional 3D para visualização e supervisão de agentes de IA, com acompanhamento de atividades, estados operacionais, integrações e aprovação humana. JavaScript, Three.js e Cloudflare.
 
@@ -62,7 +62,7 @@ Busco integrar minha experiência em infraestrutura e operações de TI às prá
 
 - 🎯 **Leads — Opportunity Intelligence** — Ferramenta de inteligência comercial B2B para descoberta, enriquecimento e qualificação de empresas. React, TypeScript, Python e Cloudflare Workers/D1.
 
-- 🌐 **[Smizmaul TI — Website]**(https://www.smizmaulti.com.br/) — Experiência digital interativa com arquitetura modular, direção de arte, motion design, WebGL e Three.js.
+- 🌐 **Smizmaul TI** — Website — Experiência digital interativa com arquitetura modular, direção de arte, motion design, WebGL e Three.js.
 
 ---
 
