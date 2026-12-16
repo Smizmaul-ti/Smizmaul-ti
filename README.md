@@ -28,13 +28,17 @@
 
 ### 🎯 Sobre Mim
 
-Profissional de Tecnologia da Informação com mais de 10 anos de experiência em sustentação de sistemas corporativos, infraestrutura de redes e suporte técnico N2/N3, incluindo operações B2B internacionais e ambientes VoIP/SIP. Experiência em diagnóstico e resolução de incidentes críticos em produção, troubleshooting avançado e análise de causa raiz (RCA).
+Analista de TI com mais de 10 anos de experiência em infraestrutura, cloud computing, sustentação de sistemas corporativos e operações de tecnologia, incluindo ambientes críticos de produção e operações B2B internacionais.
 
-Atualmente, amplio minha atuação em Engenharia de Software, com foco em desenvolvimento Full Stack, integração de sistemas via APIs REST e automações com Inteligência Artificial.
+Atualmente, curso **Análise e Desenvolvimento de Sistemas na Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)**, com foco em Engenharia de Software.
 
-**Graduando em Análise e Desenvolvimento de Sistemas — Full Stack & Mobile pela Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS).**
+Minha atuação em desenvolvimento de software abrange aplicações Full Stack, arquitetura de sistemas, APIs REST e integração de serviços, utilizando JavaScript, TypeScript, React, Next.js, Python, Node.js, C# com ASP.NET Core e PostgreSQL.
 
-Trabalho com JavaScript/TypeScript, React, Next.js, Python, SQL, PostgreSQL e Cloudflare Edge, integrando minha experiência em infraestrutura e sustentação ao desenvolvimento de soluções web.
+Em DevOps e Cloud Computing, trabalho com ambientes Linux, Docker, Microsoft Azure, Cloudflare, infraestrutura como código (IaC), pipelines CI/CD e testes automatizados.
+
+Também desenvolvo soluções de automação e Engenharia de IA, explorando arquiteturas multiagentes, integrações via MCP, engenharia de contexto, inferência local e avaliação de modelos.
+
+Busco integrar minha experiência em infraestrutura e operações de TI às práticas de Engenharia de Software, com foco em arquitetura modular, qualidade de código, segurança, desempenho e confiabilidade dos sistemas.
 
 <br/>
 
@@ -46,10 +50,19 @@ Trabalho com JavaScript/TypeScript, React, Next.js, Python, SQL, PostgreSQL e Cl
 
 ### 🚀 Projetos em Destaque
 
-* 🤖 **[SupportKit (Systems Specialist)](https://github.com/Smizmaul-ti/systems-solutions-specialist-v1)** — Suite CLI em Python para padronização de diagnósticos de sistemas, runbooks operacionais, análise de causa-raiz (RCA) e sustentação N1/N2/N3.
-* 🎙️ **[ShortDub](https://github.com/Smizmaul-ti/ShortDub)** — Pipeline Full Stack de áudio/vídeo em Python e Web Audio para download, transcrição (Whisper), tradução contextual e dublagem sincronizada (Demucs v4, Gemini, Edge TTS e FFmpeg).
-* 🎯 **[Leads MVP](https://github.com/Smizmaul-ti/Leads-MVP)** — Aplicação de inteligência comercial B2B em React, TypeScript e Cloudflare D1/Workers para enriquecimento de dados e qualificação com fontes públicas auditáveis.
-* 🛡️ **[CloudOps Hub](https://github.com/Smizmaul-ti/cloudops-ai-hub)** — Plataforma para governança de incidentes e sustentação com Next.js, ASP.NET Core (.NET/C#), PostgreSQL e Docker.
+- 📚 [Tech Library](https://github.com/Smizmaul-ti/TechLibrary) — Biblioteca digital interativa de referências técnicas, organizada em oito áreas do conhecimento, com pesquisa, filtros e interface bilíngue.
+
+- 🤖 AI Agent Office — Cockpit operacional 3D para visualização e supervisão de agentes de IA, com acompanhamento de atividades, estados operacionais, integrações e aprovação humana. JavaScript, Three.js e Cloudflare.
+
+- 🎙️ ShortDub Studio — Plataforma de processamento audiovisual, cortes automatizados, tradução contextual e dublagem sincronizada com IA. Python, Whisper, Gemini, Demucs, TTS e FFmpeg.
+
+- 🧠 Intelligence Architecture V3 — Arquitetura modular de inteligência operacional aplicada à Engenharia de Software, com engenharia de contexto, recuperação seletiva de conhecimento, governança multiagente e validação baseada em evidências.
+
+- 🛡️ CloudOps AI Hub — Plataforma de gerenciamento de incidentes, operações de TI e automação, com Next.js, ASP.NET Core, PostgreSQL, Docker e arquitetura cloud em desenvolvimento.
+
+- 🎯 Leads — Opportunity Intelligence — Ferramenta de inteligência comercial B2B para descoberta, enriquecimento e qualificação de empresas. React, TypeScript, Python e Cloudflare Workers/D1.
+
+- 🌐 [Smizmaul TI — Website](https://www.smizmaulti.com.br/) — Experiência digital interativa com arquitetura modular, direção de arte, motion design, WebGL e Three.js.
 
 ---
 
