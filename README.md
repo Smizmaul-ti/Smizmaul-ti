@@ -9,18 +9,12 @@
 
 <br/><br/>
 
-<!-- Camada 2: Contato Rapido & Conversao -->
-<a href="https://www.linkedin.com/in/lucassmizmaul/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:smizmaul.solucoes@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-&nbsp;
-<a href="https://smizmaulti.com.br">
-  <img src="https://img.shields.io/badge/Portfólio-17191E?style=for-the-badge&logo=firefox&logoColor=D6F34A" alt="Portfólio" />
-</a>
+
+<!-- Contato e Portfólio -->
+<a href="https://www.linkedin.com/in/lucassmizmaul/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="mailto:smizmaul.solucoes@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" height="28" alt="Gmail" /></a>&nbsp;&nbsp;
+<a href="https://www.smizmaulti.com.br/"><img src="https://img.shields.io/badge/Portfólio-17191E?style=flat&logo=firefox&logoColor=D6F34A" height="28" alt="Portfólio" /></a>
+
 
 </div>
 
