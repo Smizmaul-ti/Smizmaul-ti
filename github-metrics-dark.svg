@@ -24,14 +24,14 @@ svg { color: #CBD5E1 !important; }
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="196.8610962003147" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="196.8610962003147" y="0" width="134.7903575693146" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="331.6514537696293" y="0" width="45.80428447328865" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="377.45573824291796" y="0" width="40.53431100505346" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="417.9900492479714" y="0" width="32.491575820875276" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="450.48162506884665" y="0" width="3.6773054001219956" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="454.15893046896866" y="0" width="3.136230345038807" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="457.2951608140075" y="0" width="2.7048391859924963" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="198.85867414886954" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="198.85867414886954" y="0" width="133.76711759198594" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="332.62579174085545" y="0" width="45.4565683914324" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="378.0823601322879" y="0" width="40.226601104866305" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="418.3089612371542" y="0" width="32.244921090478634" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="450.55388232763283" y="0" width="3.649389709696465" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="454.2032720373293" y="0" width="3.1124221415068534" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="457.31569417883617" y="0" width="2.6843058211638624" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -43,7 +43,7 @@ svg { color: #CBD5E1 !important; }
                                 Python
                             </div>
                             <small>
-                                <div>42.8%</div>
+                                <div>43.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@ svg { color: #CBD5E1 !important; }
                                 TypeScript
                             </div>
                             <small>
-                                <div>9.96%</div>
+                                <div>9.88%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -65,7 +65,7 @@ svg { color: #CBD5E1 !important; }
                                 CSS
                             </div>
                             <small>
-                                <div>7.06%</div>
+                                <div>7.01%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@ svg { color: #CBD5E1 !important; }
                                 JavaScript
                             </div>
                             <small>
-                                <div>29.3%</div>
+                                <div>29.08%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -100,7 +100,7 @@ svg { color: #CBD5E1 !important; }
                                 HTML
                             </div>
                             <small>
-                                <div>8.81%</div>
+                                <div>8.74%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -111,7 +111,7 @@ svg { color: #CBD5E1 !important; }
                                 Jupyter Notebook
                             </div>
                             <small>
-                                <div>0.8%</div>
+                                <div>0.79%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -122,7 +122,7 @@ svg { color: #CBD5E1 !important; }
                                 Shell
                             </div>
                             <small>
-                                <div>0.59%</div>
+                                <div>0.58%</div>
                             </small>
                         </div>
                     </section>
